@@ -1,75 +1,68 @@
 # 📦 Demand & Supply Insights Dashboard
-
-## 📖 Overview
-
-The Demand & Supply Insights Dashboard is an interactive Power BI solution designed to provide complete visibility into demand forecasting, inventory performance, supplier efficiency, and order fulfillment operations. The dashboard helps supply chain teams monitor key metrics, identify demand-supply imbalances, optimize inventory levels, and improve operational decision-making.
+Supply Chain Operations & Inventory Intelligence Dashboard.
 
 ---
 
-## 🎯 Business Problem
+## 🚀 Executive Summary.
 
-Managing supply chain operations requires balancing customer demand with available inventory and supplier capacity. Without a centralized analytics solution, businesses often face:
-
-- Stock shortages and lost sales
-- Excess inventory carrying costs
-- Delayed order fulfillment
-- Inefficient procurement processes
-- Poor forecast accuracy
-
-This dashboard addresses these challenges by providing a single source of truth for demand, supply, inventory, and supplier performance metrics.
-
----
+Managing demand, inventory, and supplier performance requires timely access to accurate operational data. This Power BI dashboard transforms complex supply chain datasets into actionable business insights, enabling users to monitor demand trends, inventory health, fulfillment performance, and supplier efficiency through an intuitive interactive experience.
 
 ## 📸 Dashboard Preview.
 
 🌐 **Live Dashboard:** 🟢[View Interactive Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiYzBhNDU3YjEtZGZkZS00Y2JjLThjMTktOTJmNDE1NmYwMjFkIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9)
 
----
+**Demand & Supply Insights Dashboard** — Explore demand trends, inventory performance, supplier efficiency, fulfillment metrics, and demand-supply gaps through interactive visual analytics.
 
-## 🛠️ Tools & Technologies
+## 📊 Key Insights.
 
-- Power BI Desktop
-- Power Query
-- DAX
-- Data Modeling
-- Interactive Data Visualization
+📦 Demand Forecasting Analysis
 
----
+🏭 Supplier Performance Monitoring
 
-## ⭐ Key Features
+📈 Inventory Optimization
 
-- Interactive Filters and Slicers
-- Drill-Through Navigation
-- Dynamic KPI Monitoring
-- Advanced DAX Calculations
-- Demand Forecast Analysis
-- Inventory Optimization Insights
-- Supplier Performance Tracking
-- Executive-Level Reporting
+🚚 Order Fulfillment Tracking
+
+⚖️ Demand vs Supply Gap Analysis
 
 ---
 
-## 📈 Business Value
+## 🎯 Business Challenges.
 
-The dashboard enables supply chain and operations teams to proactively manage inventory, improve supplier collaboration, minimize stockout risks, and optimize fulfillment performance. By consolidating critical supply chain metrics into a single reporting solution, organizations can make faster and more informed business decisions.
+**Business Needed.**
+
+✔ Monitor demand fluctuations
+
+✔ Track inventory availability
+
+✔ Improve supplier performance visibility
+
+✔ Reduce stockout and overstock risks
+
+✔ Support supply chain planning
+
+## 💡 Solutions.
+
+**Delivered.**
+
+✔ Interactive supply chain dashboard
+
+✔ Inventory and fulfillment analytics
+
+✔ Demand vs supply tracking
+
+✔ Supplier performance scorecards
+
+✔ Executive KPI reporting
 
 ---
 
-## 🔑 Skills Demonstrated
+## 🌱 Strategic Insights.
 
-- Supply Chain Analytics
-- Inventory Management Analytics
-- Demand Forecasting Analysis
-- Power BI Dashboard Development
-- Data Modeling
-- DAX Calculations
-- Power Query ETL
-- KPI Design & Reporting
-- Business Intelligence
-- Data Visualization
+> The dashboard enables operations, procurement, and supply chain teams to identify demand-supply imbalances, optimize inventory levels, improve supplier reliability, and make faster data-driven decisions through centralized business intelligence.
 
 ---
 
-## 🚀 Project Outcome
+## 🛠 Technologies Used
 
-This solution transforms raw operational data into actionable insights, allowing stakeholders to monitor performance, identify bottlenecks, improve planning accuracy, and enhance overall supply chain efficiency.
+`Power BI` · `DAX` · `Power Query` · `Data Modelling`
