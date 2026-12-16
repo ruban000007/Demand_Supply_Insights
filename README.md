@@ -20,46 +20,9 @@ This dashboard addresses these challenges by providing a single source of truth 
 
 ---
 
-## 📊 Dashboard Pages
+## 📸 Dashboard Preview.
 
-### Executive Overview
-Provides a high-level view of supply chain performance through key business KPIs.
-
-**KPIs Included:**
-- Total Demand
-- Total Supply
-- Demand-Supply Gap
-- Fill Rate %
-- Service Level %
-- Inventory Available
-
-### Demand Analysis
-Analyzes demand patterns across products, locations, and time periods.
-
-**Key Insights:**
-- Demand Trends
-- Forecast vs Actual Demand
-- Product Demand Performance
-- Regional Demand Analysis
-
-### Supply Performance
-Monitors supplier efficiency and procurement effectiveness.
-
-**Key Insights:**
-- Supplier Performance Scorecard
-- Lead Time Analysis
-- On-Time Delivery Rate
-- Procurement Trends
-
-### Inventory Insights
-Provides visibility into inventory health and stock availability.
-
-**Key Insights:**
-- Inventory by Product Category
-- Days of Inventory Available
-- Slow-Moving Inventory
-- Stockout Risk Analysis
-- Excess Inventory Identification
+🌐 **Live Dashboard:** 🟢[View Interactive Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiYzBhNDU3YjEtZGZkZS00Y2JjLThjMTktOTJmNDE1NmYwMjFkIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9)
 
 ---
 
@@ -83,22 +46,6 @@ Provides visibility into inventory health and stock availability.
 - Inventory Optimization Insights
 - Supplier Performance Tracking
 - Executive-Level Reporting
-
----
-
-## 📸 Dashboard Screenshots
-
-### Executive Overview
-![Executive Dashboard](images/executive-overview.png)
-
-### Demand Analysis
-![Demand Analysis](images/demand-analysis.png)
-
-### Supply Performance
-![Supply Performance](images/supply-performance.png)
-
-### Inventory Insights
-![Inventory Insights](images/inventory-insights.png)
 
 ---
 
