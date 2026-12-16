@@ -1,4 +1,4 @@
-# 📦 Demand & Supply Insights Dashboard
+# 📦 Demand & Supply Insights.
 Supply Chain Operations & Inventory Intelligence Dashboard.
 
 ---
